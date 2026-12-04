@@ -2,7 +2,8 @@
  "_leia": "Dados da Black Guild lidos pelo jogo ao abrir. Um membro por linha. Membro novo entra SEMPRE no fim da lista. XP e moedas vêm do controle de comentários e likes do canal (regras em atividade.regras).",
  "atualizado": "2026-12-04",
  "inscritos": 2002,
- "taverna_fase": 2,
+ "taverna_fase": 4,
+  "cidade_fase": 0,
  "atividade": {"lido_em": "2026-12-04", "videos": 16, "comentarios": 153, "likes": 193, "recursos": 346, "pontos_equipes": {"vanguarda": 185, "enclave": 40, "arcano": 205, "matilha": 260, "novatos": 300, "coletores": 40, "aprendiz": 295}, "regras": {"xp_por_comentario": 10, "moedas_por_comentario": 5, "max_comentarios_por_video": 3, "xp_por_like_recebido": 5, "moedas_por_like_recebido": 2}},
  "videos": [
   {"id": "678dx-UoC7Y", "titulo": "Esse canal virou uma guilda: entra na Black Guild", "comentarios": 23, "likes": 28},
