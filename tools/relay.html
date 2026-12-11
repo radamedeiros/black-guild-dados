@@ -1,0 +1,3 @@
+<!doctype html><meta charset="utf-8"><script>
+fetch(location.href.replace(/tools\/relay\.html.*$/, 'piratas/video3_tt.mp4')).then(r => r.blob()).then(b => parent.postMessage({ relay: 1, blob: b }, '*')).catch(e => parent.postMessage({ relay: 1, err: String(e) }, '*'));
+</script>
