@@ -1,14 +1,14 @@
 {
   "versao": 1,
-  "atualizado": "2026-12-05",
+  "atualizado": "2026-12-11",
   "tiktok": "@westguild",
-  "seguidores": 2,
-  "curtidas": 2,
-  "videos": 1,
-  "comentarios_total": 1,
+  "seguidores": 9,
+  "curtidas": 22,
+  "videos": 2,
+  "comentarios_total": 8,
   "meta_dia": {
     "texto": "Comentários no vídeo do dia",
-    "tem": 1,
+    "tem": 8,
     "meta": 10,
     "premio": "O Capitão desenterra o baú e todo mundo ganha 500 de recompensa"
   },
@@ -19,7 +19,7 @@
       "funcao": "necromante",
       "desde": "2026-12-04",
       "recompensa": 1120,
-      "comentarios": 1
+      "comentarios": 3
     },
     {
       "handle": "@xpkingo",
@@ -28,6 +28,46 @@
       "desde": "2026-12-05",
       "recompensa": 1000,
       "comentarios": 0
+    },
+    {
+      "handle": "@brayan81810",
+      "nome": "Brayan",
+      "funcao": "mago",
+      "desde": "2026-12-06",
+      "recompensa": 100,
+      "comentarios": 1
+    },
+    {
+      "handle": "@heitor.tcg0",
+      "nome": "Heitor",
+      "funcao": "atirador",
+      "desde": "2026-12-06",
+      "recompensa": 100,
+      "comentarios": 1
+    },
+    {
+      "handle": "@ravennull0",
+      "nome": "RavenNull",
+      "funcao": "pescador",
+      "desde": "2026-12-06",
+      "recompensa": 100,
+      "comentarios": 1
+    },
+    {
+      "handle": "@jacar.n",
+      "nome": "Jacar",
+      "funcao": "carpinteiro",
+      "desde": "2026-12-06",
+      "recompensa": 100,
+      "comentarios": 1
+    },
+    {
+      "handle": "@batata1690",
+      "nome": "Batata",
+      "funcao": "cozinheiro",
+      "desde": "2026-12-06",
+      "recompensa": 100,
+      "comentarios": 1
     }
   ],
   "diario": [
@@ -38,6 +78,10 @@
     {
       "data": "2026-12-05",
       "txt": "Duas jangadas chegaram! Vírus 8-Bit, o Necromante de chapéu de capitão (sem ser capitão), e XPkingo, que desembarcou se declarando CAPITÃO RIVAL. Faltam 8 para o Acampamento."
+    },
+    {
+      "data": "2026-12-11",
+      "txt": "A tripulação cresceu! Brayan o Mago, Heitor o Atirador, RavenNull a Pescadora, Jacar o Carpinteiro e Batata o Cozinheiro chegaram de jangada. São 9 seguidores — falta 1 para o Acampamento!"
     }
   ]
 }
