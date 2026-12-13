@@ -1,11 +1,11 @@
 {
   "versao": 1,
-  "atualizado": "2026-12-11",
+  "atualizado": "2026-12-13",
   "tiktok": "@westguild",
-  "seguidores": 9,
+  "seguidores": 21,
   "curtidas": 22,
-  "videos": 2,
-  "comentarios_total": 8,
+  "videos": 3,
+  "comentarios_total": 27,
   "meta_dia": {
     "texto": "Comentários no vídeo do dia",
     "tem": 8,
@@ -68,6 +68,49 @@
       "desde": "2026-12-06",
       "recompensa": 100,
       "comentarios": 1
+    },
+    {
+      "handle": "@saback265",
+      "nome": "saback",
+      "funcao": "domador de animais",
+      "desde": "2026-12-13",
+      "recompensa": 100,
+      "comentarios": 1
+    },
+    {
+      "handle": "@user88134762310868",
+      "nome": "pedro",
+      "funcao": "espadachim",
+      "desde": "2026-12-13",
+      "recompensa": 100,
+      "comentarios": 1
+    },
+    {
+      "handle": "@user522489379",
+      "nome": "利維",
+      "funcao": "monstro",
+      "desde": "2026-12-13",
+      "recompensa": 100,
+      "comentarios": 3,
+      "nota": "pediu nome em japonês: 利維 (LEVI)"
+    },
+    {
+      "handle": "@mariasilveira608",
+      "nome": "espinossauro vermelho",
+      "funcao": "grumete",
+      "desde": "2026-12-13",
+      "recompensa": 100,
+      "comentarios": 1,
+      "nota": "pediu 'eu quero' — entrou como grumete"
+    },
+    {
+      "handle": "@man_of_potato",
+      "nome": "betinho",
+      "funcao": "grumete",
+      "desde": "2026-12-13",
+      "recompensa": 100,
+      "comentarios": 1,
+      "nota": "pediu ser um cachorro de 10 patas — Capitão disse ok, grumete por enquanto"
     }
   ],
   "diario": [
@@ -82,6 +125,10 @@
     {
       "data": "2026-12-11",
       "txt": "A tripulação cresceu! Brayan o Mago, Heitor o Atirador, RavenNull a Pescadora, Jacar o Carpinteiro e Batata o Cozinheiro chegaram de jangada. São 9 seguidores — falta 1 para o Acampamento!"
+    },
+    {
+      "data": "2026-12-13",
+      "txt": "A ilha tem 21 piratas e o Acampamento está de pé! Novas jangadas: saback o Domador de Animais, pedro o Espadachim, 利維 o Monstro (nome em japonês!), espinossauro vermelho e betinho chegaram ao convite do Capitão. Faltam 29 para a Vila de Pescadores."
     }
   ]
 }
