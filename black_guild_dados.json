@@ -1,7 +1,7 @@
 {
  "_leia": "Dados da Black Guild lidos pelo jogo ao abrir. Um membro por linha. Membro novo entra SEMPRE no fim da lista. XP e moedas vêm do controle de comentários e likes do canal (regras em atividade.regras).",
- "atualizado": "2026-12-13",
- "inscritos": 2016,
+ "atualizado": "2026-12-22",
+ "inscritos": 2020,
  "taverna_fase": 4,
   "cidade_fase": 0,
  "atividade": {"lido_em": "2026-12-04", "videos": 16, "comentarios": 153, "likes": 193, "recursos": 346, "pontos_equipes": {"vanguarda": 185, "enclave": 40, "arcano": 205, "matilha": 260, "novatos": 300, "coletores": 40, "aprendiz": 295}, "regras": {"xp_por_comentario": 10, "moedas_por_comentario": 5, "max_comentarios_por_video": 3, "xp_por_like_recebido": 5, "moedas_por_like_recebido": 2}},
@@ -138,13 +138,16 @@
   {"handle": "@Chokito-muca", "nome": "Chokito", "classe": "Necromante", "equipe": "enclave", "sprite": "ArchMage", "nivel": 2, "xp": 20, "moedas": 5, "comentarios": 1, "rank": "bronze", "titulo": "Recruta", "desde": "2026-12-04", "habilidade": "Revive os aliados caídos"},
   {"handle": "@EVERTONSILVA-z1j", "nome": "Everton", "classe": "Guerreiro", "equipe": "vanguarda", "sprite": "SwordMan", "nivel": 2, "xp": 20, "moedas": 5, "comentarios": 1, "rank": "bronze", "titulo": "Recruta", "desde": "2026-12-04"},
   {"handle": "@MariaAlves-g4e7x", "nome": "Maria", "classe": "Espadachim", "equipe": "vanguarda", "sprite": "SwordMan", "nivel": 2, "xp": 20, "moedas": 5, "comentarios": 1, "rank": "bronze", "titulo": "Recruta", "desde": "2026-12-04", "habilidade": "A escolhida"},
-  {"handle": "@brunotravassos1", "nome": "Bruno", "classe": "Alquimista", "equipe": "novatos", "sprite": "Blacksmith", "nivel": 2, "xp": 20, "moedas": 5, "comentarios": 1, "rank": "bronze", "titulo": "Recruta", "desde": "2026-12-04", "habilidade": "Cria armaduras e poções"},
+  {"handle": "@brunotravassos1", "nome": "Bruno", "classe": "Reencarnador", "equipe": "novatos", "sprite": "Blacksmith", "nivel": 2, "xp": 20, "moedas": 5, "comentarios": 1, "rank": "bronze", "titulo": "Recruta", "desde": "2026-12-04", "habilidade": "Reencarna e volta mais forte"},
   {"handle": "@Esperanca7719", "nome": "Esperança", "classe": "Taverneira", "equipe": "novatos", "sprite": "Merchant", "nivel": 2, "xp": 20, "moedas": 5, "comentarios": 1, "rank": "bronze", "titulo": "Recruta", "desde": "2026-12-04", "habilidade": "A primeira rodada é por conta dela"},
   {"handle": "@Gustavo-1295", "nome": "Gustavo", "classe": "Engenheiro", "equipe": "novatos", "sprite": "Worker", "nivel": 2, "xp": 20, "moedas": 5, "comentarios": 1, "rank": "bronze", "titulo": "Recruta", "desde": "2026-12-04", "habilidade": "Projeta as construções da guilda"},
   {"handle": "@achopexeu", "nome": "Achopexeu", "classe": "Ferreiro", "equipe": "novatos", "sprite": "Blacksmith", "nivel": 2, "xp": 20, "moedas": 5, "comentarios": 1, "rank": "bronze", "titulo": "Recruta", "desde": "2026-12-04"},
   {"handle": "@DaviRodrigo-i1b", "nome": "Davi Rodrigo", "classe": "Coletor", "equipe": "coletores", "sprite": "Gatherer", "nivel": 2, "xp": 20, "moedas": 5, "comentarios": 1, "rank": "bronze", "titulo": "Recruta", "desde": "2026-12-04"},
   {"handle": "@anatorres2268", "nome": "Ana Torres", "classe": "Guerreira", "equipe": "vanguarda", "sprite": "SwordMan", "nivel": 2, "xp": 20, "moedas": 5, "comentarios": 1, "rank": "bronze", "titulo": "Recruta", "desde": "2026-12-04", "habilidade": "Chegou querendo conhecer a Taverna"},
   {"handle": "@BernardoBatista-c2o", "nome": "Bernardo", "classe": "Guerreiro", "equipe": "vanguarda", "sprite": "SwordMan", "nivel": 2, "xp": 20, "moedas": 5, "comentarios": 1, "rank": "bronze", "titulo": "Recruta", "desde": "2026-12-12", "habilidade": "Chegou para reforçar a Vanguarda"},
-  {"handle": "@inclusivenada", "nome": "inclusivenada", "classe": "Guerreiro", "equipe": "vanguarda", "sprite": "SwordMan", "nivel": 2, "xp": 20, "moedas": 5, "comentarios": 1, "rank": "bronze", "titulo": "Recruta", "desde": "2026-12-12", "habilidade": "Chegou para reforçar a Vanguarda"}
+  {"handle": "@inclusivenada", "nome": "inclusivenada", "classe": "Guerreiro", "equipe": "vanguarda", "sprite": "SwordMan", "nivel": 2, "xp": 20, "moedas": 5, "comentarios": 1, "rank": "bronze", "titulo": "Recruta", "desde": "2026-12-12", "habilidade": "Chegou para reforçar a Vanguarda"},
+  {"handle": "@átomo2dolorenzoroblox125", "nome": "Átomo", "classe": "Mago Lógico", "equipe": "arcano", "sprite": "Mage", "nivel": 2, "xp": 20, "moedas": 5, "comentarios": 1, "rank": "bronze", "titulo": "Recruta", "desde": "2026-12-14", "habilidade": "Resolve qualquer enigma da guilda"},
+  {"handle": "@caduheuwald2057", "nome": "Cadu", "classe": "Recruta", "equipe": "novatos", "sprite": "PrinceMan", "nivel": 2, "xp": 20, "moedas": 5, "comentarios": 1, "rank": "bronze", "titulo": "Recruta", "desde": "2026-12-14", "habilidade": "Votou A: domar o Alfa"},
+  {"handle": "@LuisHenrique-y1m", "nome": "Luis Henrique", "classe": "Ninja", "equipe": "novatos", "sprite": "Thief", "nivel": 2, "xp": 20, "moedas": 5, "comentarios": 1, "rank": "bronze", "titulo": "Recruta", "desde": "2026-12-13", "habilidade": "Some nas sombras antes do lobo piscar"}
  ]
 }

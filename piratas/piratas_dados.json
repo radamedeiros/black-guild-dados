@@ -1,9 +1,9 @@
 {
   "versao": 1,
-  "atualizado": "2026-12-13",
+  "atualizado": "2026-12-22",
   "tiktok": "@westguild",
-  "seguidores": 21,
-  "curtidas": 22,
+  "seguidores": 22,
+  "curtidas": 58,
   "videos": 3,
   "comentarios_total": 27,
   "meta_dia": {
@@ -19,7 +19,12 @@
       "funcao": "necromante",
       "desde": "2026-12-04",
       "recompensa": 1120,
-      "comentarios": 3
+      "comentarios": 3,
+      "pedidos": [
+        "barco próprio: Piratas da Morte",
+        "chamar os esqueletos para proteger a tripulação",
+        "aumentar a recompensa"
+      ]
     },
     {
       "handle": "@xpkingo",
@@ -129,6 +134,10 @@
     {
       "data": "2026-12-13",
       "txt": "A ilha tem 21 piratas e o Acampamento está de pé! Novas jangadas: saback o Domador de Animais, pedro o Espadachim, 利維 o Monstro (nome em japonês!), espinossauro vermelho e betinho chegaram ao convite do Capitão. Faltam 29 para a Vila de Pescadores."
+    },
+    {
+      "data": "2026-12-22",
+      "txt": "Vírus 8-Bit quer um barco só dele, o Piratas da Morte, e chamar os esqueletos para proteger a ilha. A ilha tem 22 piratas. Faltam 28 para a Vila de Pescadores."
     }
   ]
 }
